@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1766540106 source:c:\c++\tubes\main.cpp
+	<iostream>
+	"tubes.h"
+
+1765424014 c:\c++\tubes\tubes.h
+	<iostream>
+
+1765426227 source:c:\c++\tubes\tubes.cpp
+	<iostream>
+	"tubes.h"
+
